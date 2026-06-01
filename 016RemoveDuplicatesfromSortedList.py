@@ -1,22 +1,22 @@
 """
 real code
 """
-# # Definition for singly-linked list.
-# class ListNode:
-#     def __init__(self, val=0, next=None):
-#         self.val = val
-#         self.next = next
-# class Solution:
-#     # def deleteDuplicates(self, head: Optional[ListNode]) -> Optional[ListNode]:
-#         # head is a 'ListNode' object, is not iterable，
-#         # dont creat new listnode,just edit the origin one
-#         hdtail = head
-#         while hdtail and hdtail.next:
-#             if hdtail.next.val == hdtail.val:
-#                 hdtail.next = hdtail.next.next
-#             else:
-#                 hdtail = hdtail.next
-#         return head
+# Definition for singly-linked list.
+class ListNode:
+    def __init__(self, val=0, next=None):
+        self.val = val
+        self.next = next
+class Solution:
+    def deleteDuplicates(self, head: Optional[ListNode]) -> Optional[ListNode]:
+        # head is a 'ListNode' object, is not iterable，
+        # dont creat new listnode,just edit the origin one
+        hdtail = head
+        while hdtail and hdtail.next:
+            if hdtail.next.val == hdtail.val:
+                hdtail.next = hdtail.next.next
+            else:
+                hdtail = hdtail.next
+        return head
     
 
 
@@ -31,25 +31,25 @@ real code
 最后再把去重后的链表转换回列表形式输出。
 """
 from utils.ListNodeModel import listNodecreate
-# class Solution:
-#     def deleteDuplicates(self, head, headls:list[int]) -> list[int]:
-#         # head is a 'ListNode' object, is not iterable，dont creat new listnode,just edit the origin one
-#         head = listNodecreate([1, 1, 2])        
-#         hdtail = head
-#         while hdtail and hdtail.next:
-#             if hdtail.next.val == hdtail.val:
-#                 hdtail.next = hdtail.next.next
-#             else:
-#                 hdtail = hdtail.next
-#         ls = []
-#         while head:
-#             ls.append(head.val)
-#             head = head.next
+class Solution:
+    def deleteDuplicates(self, head, headls:list[int]) -> list[int]:
+        # head is a 'ListNode' object, is not iterable，dont creat new listnode,just edit the origin one
+        head = listNodecreate([1, 1, 2])        
+        hdtail = head
+        while hdtail and hdtail.next:
+            if hdtail.next.val == hdtail.val:
+                hdtail.next = hdtail.next.next
+            else:
+                hdtail = hdtail.next
+        ls = []
+        while head:
+            ls.append(head.val)
+            head = head.next
         
-#         return ls
+        return ls
 
-# # Test cases
-# solution = Solution()
-# print(solution.deleteDuplicates([1, 1, 1]))  # Output: [1]
-# print(solution.deleteDuplicates([1, 1, 2, 3, 3]))  # Output: [1, 2, 3]
-# print(solution.deleteDuplicates([1, 1, 2]))  # Output: [1, 2]
+# Test cases
+solution = Solution()
+print(solution.deleteDuplicates([1, 1, 1]))  # Output: [1]
+print(solution.deleteDuplicates([1, 1, 2, 3, 3]))  # Output: [1, 2, 3]
+print(solution.deleteDuplicates([1, 1, 2]))  # Output: [1, 2]
