@@ -6,6 +6,8 @@ If the two linked lists have no intersection at all, return null.
 """
 from utils.ListNodeModel import ListNode, createListNode
 from typing import Optional
+
+
 # Runtime 117ms Beats 33.30%   Memory 37.86MB Beats 89.65%
 
 class Solution:
